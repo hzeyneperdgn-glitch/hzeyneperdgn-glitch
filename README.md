@@ -1,29 +1,60 @@
-## Hi there <img width="30" height="30" alt="space_float" src="https://github.com/user-attachments/assets/12eae2ea-95c0-42fc-8390-85cd586bda5e" />
+## Hi there, I'm Hanife Zeynep Erdoğan <img width="30" height="30" alt="space_float" src="https://github.com/user-attachments/assets/12eae2ea-95c0-42fc-8390-85cd586bda5e" />
+
+<img align="right" width="110" height="110" alt="hanife_animated" src="https://github.com/user-attachments/assets/1f72421c-0210-4efc-a713-a7937bbdcfae" />
+
+- 🎓 **Computer Engineering** student (2nd Year) at Bilecik Şeyh Edebali University
+- 🛡️ Trainee at **Türkiye Siber Vatan Programı** (Offensive & Defensive Cybersecurity)
+- 📱 Building cross-platform & Android apps with **Flutter, Dart & Kotlin**
+- 🔌 Prototyping hardware & IoT projects with **Arduino & Raspberry Pi**
+- 🏆 **1st Place** – İSTİKLAL'26 Idea Creators (*Perde Arkası*)
+
+<br />
+
+### 🌐 Connect & Stats
 
 <p align="left">
-  <!-- Programlama Dilleri -->
-  <a href="https://www.cprogramming.com/" target="_blank">
-    <img src="https://profilinator.rishav.dev/skills-assets/c-original.svg" alt="C" height="25" />
-  </a>
-  
-  <!-- GitHub İstatistik Rozetleri -->
-  <a 
-          href="https://github.com/hzeyneperdgn-glitch?tab=repositories">
-    <img alt="Total stars" src="https://custom-icon-badges.demolab.com/github/stars/hzeyneperdgn-glitch?color=55960c&style=forthebadge&labelColor=488207&logo=star&label=Stars" />
-  </a>
-  
-  <a href="https://github.com/hzeyneperdgn-glitch?tab=followers">
-    <img alt="Followers" src="https://custom-icon-badges.demolab.com/github/followers/hzeyneperdgn-glitch?color=236ad3&labelColor=1155ba&style=for-the-badge&logo=person-add&label=Follow&logoColor=white" />
+  <!-- Web Sitesi (Turuncu) -->
+  <a href="https://hanifezeyneperdogan.dev" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-hanifezeyneperdogan.dev-FF6B00?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio" />
   </a>
 
   <!-- LinkedIn -->
-  <a href="https://www.linkedin.com/in/h-zeynep-erdoğan-517537388">
+  <a href="https://www.linkedin.com/in/hanife-zeynep-erdo%C4%9Fan-517537388/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+
+  <!-- E-posta -->
+  <a href="mailto:h.zeyneperdgn@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+  </a>
+
+  <!-- GitHub İstatistik Rozetleri -->
+  <a href="https://github.com/hzeyneperdgn-glitch?tab=repositories">
+    <img alt="Total stars" src="https://custom-icon-badges.demolab.com/github/stars/hzeyneperdgn-glitch?color=55960c&style=for-the-badge&labelColor=488207&logo=star&label=Stars" />
+  </a>
+  <a href="https://github.com/hzeyneperdgn-glitch?tab=followers">
+    <img alt="Followers" src="https://custom-icon-badges.demolab.com/github/followers/hzeyneperdgn-glitch?color=236ad3&labelColor=1155ba&style=for-the-badge&logo=person-add&label=Follow&logoColor=white" />
   </a>
 </p>
 
-<p align="right">
-  <img width="100" height="100" alt="hanife_animated" src="https://github.com/user-attachments/assets/1f72421c-0210-4efc-a713-a7937bbdcfae" />
+---
 
+### 🛠️ Tech Stack & Tools
+
+<p align="left">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white" alt="Dart" />
+  <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" alt="Flutter" />
+  <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin" />
+  <img src="https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white" alt="C" />
+  <img src="https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white" alt="C#" />
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black" alt="Firebase" />
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux" />
+  <img src="https://img.shields.io/badge/Arduino-00979D?style=flat-square&logo=arduino&logoColor=white" alt="Arduino" />
+  <img src="https://img.shields.io/badge/Unity-100000?style=flat-square&logo=unity&logoColor=white" alt="Unity" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
 </p>
-
