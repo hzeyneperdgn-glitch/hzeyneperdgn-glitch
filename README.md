@@ -72,17 +72,12 @@
 
 ---
 
-### ☕ Dinlenme Köşesi *(Kod Molası)*
-
-> *"Yürüyen Şato'nun şöminesinde Calcifer yanarken, dışarıda kar yağıyorsa en güzel mola vaktidir."* 🔥❄️
-
-| Köşe | Beni Anlatan Detaylar |
-| :--- | :--- |
-| 🎬 **Favori Film & Karakter** | **Yürüyen Şato** (*Howl's Moving Castle*) ve tabii ki şöminenin yıldızı **Calcifer** 🔥 |
-| 🎃 **Estetik & Favoriler** | **Balkabağı** ve **meşe palamudu** 🌰 — web sitemde bile her köşede görebilirsiniz |
-| 🏹 **Dizi & İkonik Ekipman** | *The Walking Dead*'den **Daryl Dixon** ve onun efsane **yaylı oku (arbaleti)** |
-| 💙 **Arkadaşların Gözünden** | *Ters Yüz* (*Inside Out*) filmindeki **Üzüntü** — biraz melankolik ama her zaman gerçekçi ve samimi |
+<h2 align="center">✨ Dinlenme Yerim ✨</h2>
 
 <p align="center">
-  <sub>🔥 Calcifer'ın ateşi sönmesin, kodlar hatasız derlensin! 🎃🌰</sub>
+  <img src="dinlenme-yerim.jpg" alt="Dinlenme Yerim" width="100%" style="border-radius: 12px; box-shadow: 0 4px 20px rgba(0,0,0,0.3);" />
+</p>
+
+<p align="center">
+  <sub><i>"Yürüyen Şato'nun şöminesinde Calcifer yanarken, dışarıda kar yağıyorsa en güzel mola vaktidir." ❄️🔥🎃🌰</i></sub>
 </p>
