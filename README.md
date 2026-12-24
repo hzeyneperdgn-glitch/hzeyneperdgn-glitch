@@ -1,7 +1,7 @@
 ## Merhaba, ben Hanife Zeynep Erdoğan <img width="30" height="30" alt="space_float" src="https://github.com/user-attachments/assets/12eae2ea-95c0-42fc-8390-85cd586bda5e" />
 
 <p align="left">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=FF6B00&width=520&lines=Bilgisayar+M%C3%BChendisli%C4%9Fi+%C3%96%C4%9Frencisi+%F0%9F%8E%93;Siber+G%C3%BCvenlik+%26+Mobil+Geli%C5%9Ftirici+%F0%9F%9B%A1%EF%B8%8F;G%C3%B6m%C3%BCl%C3%BC+Sistemler+%26+Yapay+Zeka+%F0%9F%94%8C;Balkaba%C4%9F%C4%B1%2C+Me%C5%9Fe+Palamudu+%26+Calcifer+%F0%9F%8E%83%F0%9F%94%A5" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=FF6B00&width=520&lines=Bilgisayar+M%C3%BChendisli%C4%9Fi+%C3%96%C4%9Frencisi+%F0%9F%8E%93;Siber+G%C3%BCvenlik+%26+Mobil+Geli%C5%9Ftirici+%F0%9F%9B%A1%EF%B8%8F;G%C3%B6m%C3%BCl%C3%BC+Sistemler+%26+Yapay+Zeka+%F0%9F%94%8C" alt="Typing SVG" />
 </p>
 
 <img align="right" width="115" height="115" alt="hanife_animated" src="https://github.com/user-attachments/assets/1f72421c-0210-4efc-a713-a7937bbdcfae" />
@@ -74,10 +74,4 @@
 
 <h2 align="center">✨ Dinlenme Yerim ✨</h2>
 
-<p align="center">
-  <img src="dinlenme-yerim.jpg" alt="Dinlenme Yerim" width="100%" style="border-radius: 12px; box-shadow: 0 4px 20px rgba(0,0,0,0.3);" />
-</p>
-
-<p align="center">
-  <sub><i>"Yürüyen Şato'nun şöminesinde Calcifer yanarken, dışarıda kar yağıyorsa en güzel mola vaktidir." ❄️🔥🎃🌰</i></sub>
-</p>
+<img width="2688" height="1512" alt="dinlenme-yerim jpg" src="https://github.com/user-attachments/assets/3564c6f3-1e6b-40c3-9bd5-3a00a615960d" />
