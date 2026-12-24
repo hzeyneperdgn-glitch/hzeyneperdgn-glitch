@@ -7,6 +7,7 @@
 - 📱 **Flutter, Dart ve Kotlin** ile mobil uygulamalar geliştiriyorum.
 - 🔌 **Arduino ve Raspberry Pi** ile gömülü sistem prototipleri tasarlıyorum.
 - 🏆 **İSTİKLAL'26 Fikir Üretenler** kategorisi 1.'si (*Perde Arkası*)
+- 🌐 Kişisel web sitem: **[hanifezeyneperdogan.dev](https://hanifezeyneperdogan.dev)**
 
 <br />
 
@@ -30,10 +31,10 @@
 
   <!-- GitHub İstatistik Rozetleri -->
   <a href="https://github.com/hzeyneperdgn-glitch?tab=repositories">
-    <img alt="Total stars" src="https://custom-icon-badges.demolab.com/github/stars/hzeyneperdgn-glitch?color=55960c&style=for-the-badge&labelColor=488207&logo=star&label=Yıldız" />
+    <img alt="Yıldızlar" src="https://img.shields.io/github/stars/hzeyneperdgn-glitch?affiliations=OWNER&style=for-the-badge&label=Y%C4%B1ld%C4%B1z&color=55960c&logo=github" />
   </a>
   <a href="https://github.com/hzeyneperdgn-glitch?tab=followers">
-    <img alt="Followers" src="https://custom-icon-badges.demolab.com/github/followers/hzeyneperdgn-glitch?color=236ad3&labelColor=1155ba&style=for-the-badge&logo=person-add&label=Takipçi&logoColor=white" />
+    <img alt="Takipçiler" src="https://img.shields.io/github/followers/hzeyneperdgn-glitch?style=for-the-badge&label=Takip%C3%A7i&color=236ad3&logo=github" />
   </a>
 </p>
 
